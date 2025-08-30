@@ -1,7 +1,14 @@
 import React from 'react';
 
+interface Experience {
+  jobTitle: string;
+  company: string;
+  dates: string;
+  responsibilities: string;
+}
+
 interface ExperienceProps {
-  experience: any[];
+  experience: Experience[];
   onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>, index: number) => void;
   onAdd: () => void;
   onRemove: (index: number) => void;

@@ -1,5 +1,24 @@
 import React from 'react';
 
+interface Experience {
+  jobTitle: string;
+  company: string;
+  dates: string;
+  responsibilities: string;
+}
+
+interface Education {
+  degree: string;
+  university: string;
+  dates: string;
+}
+
+interface Project {
+  projectName: string;
+  description: string;
+  technologies: string;
+}
+
 interface ResumePreviewProps {
   name: string;
   email: string;
@@ -7,10 +26,10 @@ interface ResumePreviewProps {
   linkedin: string;
   github: string;
   summary: string;
-  experience: any[];
-  education: any[];
+  experience: Experience[];
+  education: Education[];
   skills: string;
-  projects: any[];
+  projects: Project[];
 }
 
 export default function ResumePreview({ name, email, phone, linkedin, github, summary, experience, education, skills, projects }: ResumePreviewProps) {

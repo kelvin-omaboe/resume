@@ -1,7 +1,13 @@
 import React from 'react';
 
+interface Project {
+  projectName: string;
+  description: string;
+  technologies: string;
+}
+
 interface ProjectsProps {
-  projects: any[];
+  projects: Project[];
   onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>, index: number) => void;
   onAdd: () => void;
   onRemove: (index: number) => void;

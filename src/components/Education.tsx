@@ -1,7 +1,13 @@
 import React from 'react';
 
+interface Education {
+  degree: string;
+  university: string;
+  dates: string;
+}
+
 interface EducationProps {
-  education: any[];
+  education: Education[];
   onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>, index: number) => void;
   onAdd: () => void;
   onRemove: (index: number) => void;

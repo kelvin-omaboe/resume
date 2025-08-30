@@ -3,8 +3,40 @@ import Experience from './Experience';
 import Education from './Education';
 import Projects from './Projects';
 
+interface Experience {
+  jobTitle: string;
+  company: string;
+  dates: string;
+  responsibilities: string;
+}
+
+interface Education {
+  degree: string;
+  university: string;
+  dates: string;
+}
+
+interface Project {
+  projectName: string;
+  description: string;
+  technologies: string;
+}
+
+interface Resume {
+  name: string;
+  email: string;
+  phone: string;
+  linkedin: string;
+  github: string;
+  summary: string;
+  skills: string;
+  experience: Experience[];
+  education: Education[];
+  projects: Project[];
+}
+
 interface ResumeFormProps {
-  resume: any;
+  resume: Resume;
   onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => void;
   onExperienceChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>, index: number) => void;
   onAddExperience: () => void;
